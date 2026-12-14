@@ -1,23 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>To Do List</title>
 </head>
+
+<style>
+    .container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    #text-box {
+        width: 70%;
+        padding: 10px;
+        margin-right: 10px;
+    }
+
+    #button {
+        padding: 10px 20px;
+    }
+    li{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 5px 0;
+        list-style-type: none;
+    }
+</style>
+
 <body>
-    <input type="text" id="text-box" placeholder="Enter Task"/>
-    <ul id="text-content"></ul>
-    <button id="button">Add Task</button>
-    
+    <div class="container">
+        <input type="text" id="text-box" placeholder="Enter Task" />
+        <button id="button">Add Task</button>
+        <ul id="text-content"></ul>
+        
+    </div>
+
+
     <script>
         let input = document.querySelector("#text-box");
         console.log(input);
         let getbutton = document.querySelector("button");
         let ul = document.getElementById("text-content");
-        getbutton.addEventListener("click",function(){
+        getbutton.addEventListener("click", function () {
             let li = document.createElement("li");
-            li.textContent= input.value;
+            li.textContent = input.value;
             ul.append(li);
 
             input.value = "";
@@ -26,11 +57,12 @@
             removeButton.textContent = "Remove";
             li.append(removeButton);
 
-            removeButton.addEventListener("click", function(){
+            removeButton.addEventListener("click", function () {
                 ul.removeChild(li);
             })
-            
+
         })
     </script>
 </body>
+
 </html>
