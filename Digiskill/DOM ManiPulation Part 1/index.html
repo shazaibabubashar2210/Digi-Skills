@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Part 1</title>
+</head>
+<body>
+    
+    <h1>DOM Practice</h1>
+    <p>Hello World</p>
+    <button onclick="changeParaColor()">Click Me</button>
+    <button onclick="changeHeading()">Change Heading</button>
+    <script>
+        let changeParaColor = () =>{
+            let changeColor = document.getElementsByTagName("p");
+             changeColor[0].style.color="red";
+        }
+
+        let changeHeading = () =>{
+            let changeHeading = document.getElementsByTagName("h1");
+             changeHeading[0].innerHTML="Hi from digi skill course";
+        }
+    </script>
+</body>
+</html>
