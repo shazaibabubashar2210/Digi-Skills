@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Storage</title>
+</head>
+<body>
+    
+    <h1>Local Storage</h1>
+        
+    <button onclick="saveData()">Save Data</button>
+    <button onclick="loadData()">Load Data</button>
+
+    <script>
+
+        // These are the methods available to set and get items and remove items all or by id
+        // localStorage.setItem('key', 'value');
+        // localStorage.getItem('key');
+        // localStorage.removeItem('key');
+        // localStorage.clear();
+
+        let saveData = () => {
+           localStorage.setItem('name', 'John Doe');
+           localStorage.setItem('age', '30');
+        }
+
+
+        let loadData = () => {
+            let name = localStorage.getItem('name');
+            let age = localStorage.getItem('age');
+            console.log(`Name: ${name}, Age: ${age}`);
+        }
+    </script>
+</body>
+</html>
